@@ -312,8 +312,9 @@ export function generateHtml(data: CardData): string {
       </table>
     `;
 
+  // 모바일 반응형을 위해 width는 100%로 풀고, max-width로 제한함
   return `<center>
-<table width="${containerWidthStr}" border="0" cellspacing="0" cellpadding="0" style="max-width:${containerWidthStr}px; width:${containerWidthStr}px; table-layout:fixed; background-color:${bgMain}; border:1px solid ${border}; border-collapse:collapse;">
+<table width="100%" border="0" cellspacing="0" cellpadding="0" style="max-width:${containerWidthStr}px; width:100%; table-layout:fixed; background-color:${bgMain}; border:1px solid ${border}; border-collapse:collapse;">
   <tr>
     <td bgcolor="${bgMain}" style="background-color:${bgMain}; padding:0;">
       
